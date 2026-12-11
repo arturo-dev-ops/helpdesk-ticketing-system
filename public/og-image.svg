@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <!-- Fondo -->
+  <rect width="1200" height="630" fill="#1b1b18"/>
+
+  <!-- Patrón decorativo sutil -->
+  <defs>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#2a2a28" stroke-width="0.5"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#grid)" opacity="0.3"/>
+
+  <!-- Logo central -->
+  <g transform="translate(600, 220)">
+    <!-- Círculo fondo logo -->
+    <circle cx="0" cy="0" r="100" fill="#2a2a28"/>
+    <!-- Ticket icon -->
+    <path d="M-60 -60 L60 -60 L60 -10 L10 -10 L0 20 L-10 -10 L-60 -10 Z" fill="white" stroke="none"/>
+    <path d="M-20 -20 L0 0 L30 -30" stroke="white" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Título -->
+  <text x="600" y="400" font-family="system-ui, -apple-system, sans-serif" font-size="48" font-weight="bold" fill="white" text-anchor="middle">HelpdeskPro.dev</text>
+
+  <!-- Subtítulo -->
+  <text x="600" y="460" font-family="system-ui, -apple-system, sans-serif" font-size="24" fill="#a1a09a" text-anchor="middle">Sistema Profesional de Helpdesk &amp; Ticketing</text>
+
+  <!-- Tagline -->
+  <text x="600" y="520" font-family="system-ui, -apple-system, sans-serif" font-size="18" fill="#706f6c" text-anchor="middle">Gestiona incidencias • Automatiza soporte • Mejora la experiencia</text>
+
+  <!-- Footer -->
+  <text x="600" y="580" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4a4a48" text-anchor="middle">helpdeskpro.dev  |  +34 674 99 86 17  |  arturojimenezaparicio@gmail.com</text>
+</svg>

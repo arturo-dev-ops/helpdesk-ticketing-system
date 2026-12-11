@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Fondo circular -->
+  <circle cx="50" cy="50" r="50" fill="#1b1b18"/>
+  <!-- Icono de ticket/helpdesk -->
+  <path d="M30 30 L70 30 L70 45 L55 45 L50 55 L45 45 L30 45 Z" fill="white" stroke="none"/>
+  <!-- Detalle de checkmark en el ticket -->
+  <path d="M40 38 L47 45 L60 33" stroke="white" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
